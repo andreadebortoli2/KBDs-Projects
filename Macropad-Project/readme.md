@@ -1,6 +1,5 @@
-# Description:
-after built a macro-pad with raspberry pi pico thisproject make it work:
+# Raspberry Pi Pico Macropad
 
-- macropad programmed in circuitPython send hotkeys for keys and a rotary encoder
-- AutoHotkey read macropad inputs and for certain type of hotkey run different scripts
-- in python there is a script the help open vs code depending on the type of project
+- **CircuitPython** firmware sends keyboard shortcuts from the macropad's keys and rotary encoder.
+- **AutoHotkey** listens for those shortcuts on Windows and runs the associated scripts.
+- A **Python** script helps open projects in VS Code based on their type.
